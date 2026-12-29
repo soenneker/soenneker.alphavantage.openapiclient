@@ -12,7 +12,7 @@ namespace Soenneker.AlphaVantage.OpenApiClient.Models
     public partial class TOOL_GETInput : IParsable
     #pragma warning restore CS1591
     {
-        /// <summary>The tool_name property</summary>
+        /// <summary>The name of the tool to get schema for (e.g., &quot;TIME_SERIES_DAILY&quot;),</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.AlphaVantage.OpenApiClient.Models.TOOL_GETInput.TOOL_GETInput_tool_name? ToolName { get; set; }

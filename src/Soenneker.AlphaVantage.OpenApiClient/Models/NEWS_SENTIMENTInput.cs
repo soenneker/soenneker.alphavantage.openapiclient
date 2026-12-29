@@ -14,7 +14,7 @@ namespace Soenneker.AlphaVantage.OpenApiClient.Models
     {
         /// <summary>Number of results to return. Default 50, max 1000.</summary>
         public int? Limit { get; set; }
-        /// <summary>Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code).</summary>
+        /// <summary>Parameter return_full_data</summary>
         public bool? ReturnFullData { get; set; }
         /// <summary>Sort order - &quot;LATEST&quot; (default), &quot;EARLIEST&quot;, or &quot;RELEVANCE&quot;.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER

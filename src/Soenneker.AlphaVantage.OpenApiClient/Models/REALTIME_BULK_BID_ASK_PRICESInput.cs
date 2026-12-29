@@ -28,7 +28,7 @@ namespace Soenneker.AlphaVantage.OpenApiClient.Models
 #else
         public string Entitlement { get; set; }
 #endif
-        /// <summary>Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code).</summary>
+        /// <summary>Parameter return_full_data</summary>
         public bool? ReturnFullData { get; set; }
         /// <summary>Up to 100 symbols separated by comma. Alpha Vantage honors only the first 100 symbols provided. Example: MSFT,AAPL,IBM</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER

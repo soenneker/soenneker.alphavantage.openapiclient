@@ -12,7 +12,7 @@ namespace Soenneker.AlphaVantage.OpenApiClient.Models
     public partial class MARKET_STATUSInput : IParsable
     #pragma warning restore CS1591
     {
-        /// <summary>The entitlement property</summary>
+        /// <summary>&quot;delayed&quot; for 15-minute delayed data, &quot;realtime&quot; for realtime data</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Entitlement { get; set; }
@@ -20,7 +20,7 @@ namespace Soenneker.AlphaVantage.OpenApiClient.Models
 #else
         public string Entitlement { get; set; }
 #endif
-        /// <summary>The return_full_data property</summary>
+        /// <summary>Parameter return_full_data</summary>
         public bool? ReturnFullData { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value

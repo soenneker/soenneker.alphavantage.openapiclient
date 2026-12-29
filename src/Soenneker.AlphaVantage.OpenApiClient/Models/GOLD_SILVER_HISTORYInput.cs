@@ -28,7 +28,7 @@ namespace Soenneker.AlphaVantage.OpenApiClient.Models
 #else
         public string Interval { get; set; }
 #endif
-        /// <summary>Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code).</summary>
+        /// <summary>Parameter return_full_data</summary>
         public bool? ReturnFullData { get; set; }
         /// <summary>For gold, strings GOLD and XAU are accepted. For silver, strings SILVER and XAG are accepted.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER

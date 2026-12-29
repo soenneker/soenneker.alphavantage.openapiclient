@@ -28,7 +28,7 @@ namespace Soenneker.AlphaVantage.OpenApiClient.Models
 #else
         public string Market { get; set; }
 #endif
-        /// <summary>Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code).</summary>
+        /// <summary>Parameter return_full_data</summary>
         public bool? ReturnFullData { get; set; }
         /// <summary>The digital/crypto currency of your choice. It can be any of the currencies in the digital currency list. For example: symbol=BTC.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER

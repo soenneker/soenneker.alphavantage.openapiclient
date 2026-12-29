@@ -38,7 +38,7 @@ namespace Soenneker.AlphaVantage.OpenApiClient.Models
 #endif
         /// <summary>Enable greeks &amp; implied volatility (IV) fields alongside the FMV mark.</summary>
         public bool? RequireGreeks { get; set; }
-        /// <summary>Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code).</summary>
+        /// <summary>Parameter return_full_data</summary>
         public bool? ReturnFullData { get; set; }
         /// <summary>The name of the equity of your choice. For example: symbol=IBM</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER

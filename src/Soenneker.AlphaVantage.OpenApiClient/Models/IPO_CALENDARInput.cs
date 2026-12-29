@@ -12,7 +12,7 @@ namespace Soenneker.AlphaVantage.OpenApiClient.Models
     public partial class IPO_CALENDARInput : IParsable
     #pragma warning restore CS1591
     {
-        /// <summary>The return_full_data property</summary>
+        /// <summary>Parameter return_full_data</summary>
         public bool? ReturnFullData { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value

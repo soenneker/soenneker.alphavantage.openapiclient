@@ -40,7 +40,7 @@ namespace Soenneker.AlphaVantage.OpenApiClient.Models
 #endif
         /// <summary>Moving average type. By default, matype=0. Integers 0 - 8 are accepted with the following mappings.</summary>
         public int? Matype { get; set; }
-        /// <summary>1min, 5min, 15min, 30min, 60min, daily, weekly, monthly</summary>
+        /// <summary>Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min) for the equity markets.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Month { get; set; }
@@ -48,7 +48,7 @@ namespace Soenneker.AlphaVantage.OpenApiClient.Models
 #else
         public string Month { get; set; }
 #endif
-        /// <summary>Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code).</summary>
+        /// <summary>Parameter return_full_data</summary>
         public bool? ReturnFullData { get; set; }
         /// <summary>The desired price type in the time series. Four types are supported: close, open, high, low</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER

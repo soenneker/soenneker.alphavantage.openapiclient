@@ -38,7 +38,7 @@ namespace Soenneker.AlphaVantage.OpenApiClient.Models
 #else
         public string Interval { get; set; }
 #endif
-        /// <summary>1min, 5min, 15min, 30min, 60min, daily, weekly, monthly</summary>
+        /// <summary>Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min)</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Month { get; set; }
@@ -46,7 +46,7 @@ namespace Soenneker.AlphaVantage.OpenApiClient.Models
 #else
         public string Month { get; set; }
 #endif
-        /// <summary>Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code).</summary>
+        /// <summary>Parameter return_full_data</summary>
         public bool? ReturnFullData { get; set; }
         /// <summary>The time period of the slow EMA. Positive integers are accepted. By default, slowperiod=10.</summary>
         public int? Slowperiod { get; set; }

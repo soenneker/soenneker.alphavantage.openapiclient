@@ -15,12 +15,12 @@ namespace Soenneker.AlphaVantage.OpenApiClient.Models
         /// <summary>Dictionary of arguments matching the tool&apos;s parameter schema</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public global::Soenneker.AlphaVantage.OpenApiClient.Models.TOOL_CALLInput_arguments? Arguments { get; set; }
+        public string? Arguments { get; set; }
 #nullable restore
 #else
-        public global::Soenneker.AlphaVantage.OpenApiClient.Models.TOOL_CALLInput_arguments Arguments { get; set; }
+        public string Arguments { get; set; }
 #endif
-        /// <summary>The name of the tool to call (e.g., &apos;TIME_SERIES_DAILY&apos;)</summary>
+        /// <summary>The name of the tool to call (e.g., &quot;TIME_SERIES_DAILY&quot;)</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? ToolName { get; set; }
@@ -46,7 +46,7 @@ namespace Soenneker.AlphaVantage.OpenApiClient.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
-                { "arguments", n => { Arguments = n.GetObjectValue<global::Soenneker.AlphaVantage.OpenApiClient.Models.TOOL_CALLInput_arguments>(global::Soenneker.AlphaVantage.OpenApiClient.Models.TOOL_CALLInput_arguments.CreateFromDiscriminatorValue); } },
+                { "arguments", n => { Arguments = n.GetStringValue(); } },
                 { "tool_name", n => { ToolName = n.GetStringValue(); } },
             };
         }
@@ -57,7 +57,7 @@ namespace Soenneker.AlphaVantage.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteObjectValue<global::Soenneker.AlphaVantage.OpenApiClient.Models.TOOL_CALLInput_arguments>("arguments", Arguments);
+            writer.WriteStringValue("arguments", Arguments);
             writer.WriteStringValue("tool_name", ToolName);
         }
     }

@@ -12,11 +12,11 @@ namespace Soenneker.AlphaVantage.OpenApiClient.Models
     public partial class ADD_TWO_NUMBERSInput : IParsable
     #pragma warning restore CS1591
     {
-        /// <summary>The a property</summary>
+        /// <summary>Parameter a</summary>
         public int? A { get; set; }
-        /// <summary>The b property</summary>
+        /// <summary>Parameter b</summary>
         public int? B { get; set; }
-        /// <summary>The return_full_data property</summary>
+        /// <summary>Parameter return_full_data</summary>
         public bool? ReturnFullData { get; set; }
         /// <summary>
         /// Creates a new instance of the appropriate class based on discriminator value

@@ -1,8 +1,8 @@
 {
-  "descriptionHash": "612191D02E948D34B61D8584D6D7787F70C6835703008D2CAEA562D5D04B31EEA632C11F27CF0A43835E746B337766F0197C54AAD8C2863AD61940A6A39FD8D7",
+  "descriptionHash": "5D44A1165061BA2638D8D8B1AE3AB16D407C9D86D481C88143862259D9BE8A20A2D51134DDFF9B10C304E4C8B66FA86BFE3A41C96573D77762DC8A9366DF9B19",
   "descriptionLocation": "../../openapi.json",
   "lockFileVersion": "1.0.0",
-  "kiotaVersion": "1.38.0",
+  "kiotaVersion": "1.40.0",
   "clientClassName": "AlphaVantageOpenApiClient",
   "typeAccessModifier": "Public",
   "clientNamespaceName": "Soenneker.AlphaVantage.OpenApiClient",

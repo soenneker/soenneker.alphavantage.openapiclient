@@ -35,9 +35,9 @@
         "description": "Returns current and 20\u002B years of historical intraday OHLCV time series of the equity specified.",
         "x-mcp-annotations": {
           "title": "Time Series Intraday",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -71,9 +71,9 @@
         "description": "Returns raw daily time series (OHLCV) of the global equity specified, covering 20\u002B years of historical data.",
         "x-mcp-annotations": {
           "title": "Time Series Daily",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -107,9 +107,9 @@
         "description": "Returns raw daily OHLCV values, adjusted close values, and historical split/dividend events.",
         "x-mcp-annotations": {
           "title": "Time Series Daily Adjusted",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -143,9 +143,9 @@
         "description": "Returns weekly time series (last trading day of each week, OHLCV) covering 20\u002B years of historical data.",
         "x-mcp-annotations": {
           "title": "Time Series Weekly",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -179,9 +179,9 @@
         "description": "Returns weekly adjusted time series (OHLCV, adjusted close, volume, dividend) covering 20\u002B years.",
         "x-mcp-annotations": {
           "title": "Time Series Weekly Adjusted",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -215,9 +215,9 @@
         "description": "Returns monthly time series (last trading day of each month, OHLCV) covering 20\u002B years.",
         "x-mcp-annotations": {
           "title": "Time Series Monthly",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -251,9 +251,9 @@
         "description": "Returns monthly adjusted time series (OHLCV, adjusted close, volume, dividend) covering 20\u002B years.",
         "x-mcp-annotations": {
           "title": "Time Series Monthly Adjusted",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -287,9 +287,9 @@
         "description": "Returns the latest price and volume information for a ticker.",
         "x-mcp-annotations": {
           "title": "Global Quote",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -323,9 +323,9 @@
         "description": "Returns realtime quotes for US-traded symbols in bulk, accepting up to 100 symbols per request.",
         "x-mcp-annotations": {
           "title": "Realtime Bulk Quotes",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -359,9 +359,9 @@
         "description": "Returns realtime bid and ask prices for US-traded symbols in bulk, covering regular and extended trading hours.",
         "x-mcp-annotations": {
           "title": "Realtime Bulk Bid Ask Prices",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -395,9 +395,9 @@
         "description": "Returns best-matching symbols and market information based on keywords.",
         "x-mcp-annotations": {
           "title": "Symbol Search",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -431,9 +431,9 @@
         "description": "Returns the current market status (open vs. closed) of major trading venues worldwide.",
         "x-mcp-annotations": {
           "title": "Market Status",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -467,9 +467,9 @@
         "description": "Returns realtime US options data with full market coverage. Option chains are sorted by expiration dates in chronological order. Within the same expiration date, contracts are sorted by strike prices from low to high.",
         "x-mcp-annotations": {
           "title": "Realtime Options",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -503,9 +503,9 @@
         "description": "Returns realtime FMV (fair market value) mark prices for US options. Option chains are sorted by expiration dates in chronological order. Within the same expiration date, contracts are sorted by strike prices from low to high.",
         "x-mcp-annotations": {
           "title": "Realtime Options FMV",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -539,9 +539,9 @@
         "description": "Returns the realtime put-call ratio for US-traded equities and ETFs. The put-call ratio is calculated for the entire option chain as well as for each specific expiration date. A put-call ratio equal to or less than 0.6 typically signals a bullish market sentiment, while a ratio equal to or greater than 1.0 signals a bearish sentiment.",
         "x-mcp-annotations": {
           "title": "Realtime Put Call Ratio",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -575,9 +575,9 @@
         "description": "Returns the realtime volume-to-open-interest ratio within an option chain. A high ratio (volume much larger than open interest) often suggests heavy trading activity relative to existing positions, which can indicate short-term speculation, increased liquidity, or possible trend changes. A low ratio (volume small compared to open interest) implies that most positions are being held rather than actively traded, signaling more stable or less volatile conditions.",
         "x-mcp-annotations": {
           "title": "Realtime Volume Open Interest Ratio",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -611,9 +611,9 @@
         "description": "Returns the full historical options chain for a specific symbol on a specific date. Covers 15\u002B years of history. Implied volatility (IV) and common Greeks (e.g., delta, gamma, theta, vega, rho) are also returned. Option chains are sorted by expiration dates in chronological order. Within the same expiration date, contracts are sorted by strike prices from low to high.",
         "x-mcp-annotations": {
           "title": "Historical Options",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -647,9 +647,9 @@
         "description": "Returns the historical put-call ratio for US-traded equities and ETFs. The put-call ratio is calculated for the entire option chain as well as for each specific expiration date. Covers data from 2008-01-01 to the previous trading session.",
         "x-mcp-annotations": {
           "title": "Historical Put Call Ratio",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -683,9 +683,9 @@
         "description": "Returns the historical volume-to-open-interest ratio within an option chain. A high ratio (volume much larger than open interest) often suggests heavy trading activity relative to existing positions, which can indicate short-term speculation, increased liquidity, or possible trend changes. A low ratio (volume small compared to open interest) implies that most positions are being held rather than actively traded, signaling more stable or less volatile conditions.",
         "x-mcp-annotations": {
           "title": "Historical Volume Open Interest Ratio",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -719,9 +719,9 @@
         "description": "Returns live and historical market news \u0026 sentiment data from premier news outlets worldwide. Covers stocks, cryptocurrencies, forex, and topics like fiscal policy, mergers \u0026 acquisitions, IPOs.",
         "x-mcp-annotations": {
           "title": "News Sentiment",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -755,9 +755,9 @@
         "description": "Returns earnings call transcript for a company in a specific quarter. Covers 15\u002B years of history enriched with LLM-based sentiment signals.",
         "x-mcp-annotations": {
           "title": "Earnings Call Transcript",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -791,9 +791,9 @@
         "description": "Returns top 20 gainers, losers, and most active traded tickers in the US market.",
         "x-mcp-annotations": {
           "title": "Top Gainers Losers",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -827,9 +827,9 @@
         "description": "Returns latest and historical insider transactions by key stakeholders. Covers transactions by founders, executives, board members, etc.",
         "x-mcp-annotations": {
           "title": "Insider Transactions",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -863,9 +863,9 @@
         "description": "Returns institutional ownership and holdings information for an equity.",
         "x-mcp-annotations": {
           "title": "Institutional Holdings",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -899,9 +899,9 @@
         "description": "Returns advanced analytics metrics for time series over a fixed temporal window. Calculates metrics like total return, variance, auto-correlation, etc.",
         "x-mcp-annotations": {
           "title": "Analytics Fixed Window",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -935,9 +935,9 @@
         "description": "Returns advanced analytics metrics for time series over sliding time windows. Calculates moving metrics like variance over time periods. Example: moving variance over 5 years with 100-point window.",
         "x-mcp-annotations": {
           "title": "Analytics Sliding Window",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -971,9 +971,9 @@
         "description": "Returns the West Texas Intermediate (WTI) crude oil prices in daily, weekly, and monthly horizons.",
         "x-mcp-annotations": {
           "title": "WTI",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -1007,9 +1007,9 @@
         "description": "Returns the Brent (Europe) crude oil prices in daily, weekly, and monthly horizons.",
         "x-mcp-annotations": {
           "title": "Brent",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -1043,9 +1043,9 @@
         "description": "Returns the Henry Hub natural gas spot prices in daily, weekly, and monthly horizons.",
         "x-mcp-annotations": {
           "title": "Natural Gas",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -1079,9 +1079,9 @@
         "description": "Returns the global price of copper in monthly, quarterly, and annual horizons.",
         "x-mcp-annotations": {
           "title": "Copper",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -1115,9 +1115,9 @@
         "description": "Returns the global price of aluminum in monthly, quarterly, and annual horizons.",
         "x-mcp-annotations": {
           "title": "Aluminum",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -1151,9 +1151,9 @@
         "description": "Returns the global price of wheat in monthly, quarterly, and annual horizons.",
         "x-mcp-annotations": {
           "title": "Wheat",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -1187,9 +1187,9 @@
         "description": "Returns the global price of corn in monthly, quarterly, and annual horizons.",
         "x-mcp-annotations": {
           "title": "Corn",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -1223,9 +1223,9 @@
         "description": "Returns the global price of cotton in monthly, quarterly, and annual horizons.",
         "x-mcp-annotations": {
           "title": "Cotton",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -1259,9 +1259,9 @@
         "description": "Returns the global price of sugar in monthly, quarterly, and annual horizons.",
         "x-mcp-annotations": {
           "title": "Sugar",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -1295,9 +1295,9 @@
         "description": "Returns the global price of coffee in monthly, quarterly, and annual horizons.",
         "x-mcp-annotations": {
           "title": "Coffee",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -1331,9 +1331,9 @@
         "description": "Returns the global price index of all commodities in monthly, quarterly, and annual temporal dimensions.",
         "x-mcp-annotations": {
           "title": "All Commodities",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -1367,9 +1367,9 @@
         "description": "Returns the live spot prices of gold and silver metals.",
         "x-mcp-annotations": {
           "title": "Gold Silver Spot",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -1403,9 +1403,9 @@
         "description": "Returns the historical gold and silver prices in daily, weekly, and monthly horizons.",
         "x-mcp-annotations": {
           "title": "Gold Silver History",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -1439,9 +1439,9 @@
         "description": "Returns the realtime exchange rate for any pair of digital currency (e.g., Bitcoin) or physical currency (e.g., USD).",
         "x-mcp-annotations": {
           "title": "Currency Exchange Rate",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -1475,9 +1475,9 @@
         "description": "Returns intraday time series (timestamp, open, high, low, close, volume) of the cryptocurrency specified, updated realtime.",
         "x-mcp-annotations": {
           "title": "Crypto Intraday",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -1511,9 +1511,9 @@
         "description": "Returns the daily historical time series for a digital currency (e.g., BTC) traded on a specific market (e.g., EUR/Euro), refreshed daily at midnight (UTC). Prices and volumes are quoted in both the market-specific currency and USD.",
         "x-mcp-annotations": {
           "title": "Digital Currency Daily",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -1547,9 +1547,9 @@
         "description": "Returns the weekly historical time series for a digital currency (e.g., BTC) traded on a specific market (e.g., EUR/Euro), refreshed daily at midnight (UTC). Prices and volumes are quoted in both the market-specific currency and USD.",
         "x-mcp-annotations": {
           "title": "Digital Currency Weekly",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -1583,9 +1583,9 @@
         "description": "Returns the monthly historical time series for a digital currency (e.g., BTC) traded on a specific market (e.g., EUR/Euro), refreshed daily at midnight (UTC). Prices and volumes are quoted in both the market-specific currency and USD.",
         "x-mcp-annotations": {
           "title": "Digital Currency Monthly",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -1619,9 +1619,9 @@
         "description": "Returns the annual and quarterly Real GDP of the United States.",
         "x-mcp-annotations": {
           "title": "Real GDP",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -1655,9 +1655,9 @@
         "description": "Returns the quarterly Real GDP per Capita data of the United States.",
         "x-mcp-annotations": {
           "title": "Real GDP Per Capita",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -1691,9 +1691,9 @@
         "description": "Returns the daily, weekly, and monthly US treasury yield of a given maturity timeline (e.g., 5 year, 30 year, etc).",
         "x-mcp-annotations": {
           "title": "Treasury Yield",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -1727,9 +1727,9 @@
         "description": "Returns the daily, weekly, and monthly federal funds rate (interest rate) of the United States.",
         "x-mcp-annotations": {
           "title": "Federal Funds Rate",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -1763,9 +1763,9 @@
         "description": "Returns the monthly and semiannual consumer price index (CPI) of the United States. CPI is widely regarded as the barometer of inflation levels in the broader economy.",
         "x-mcp-annotations": {
           "title": "CPI",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -1799,9 +1799,9 @@
         "description": "Returns the annual inflation rates (consumer prices) of the United States.",
         "x-mcp-annotations": {
           "title": "Inflation",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -1835,9 +1835,9 @@
         "description": "Returns the monthly Advance Retail Sales: Retail Trade data of the United States.",
         "x-mcp-annotations": {
           "title": "Retail Sales",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -1871,9 +1871,9 @@
         "description": "Returns the monthly manufacturers\u0027 new orders of durable goods in the United States.",
         "x-mcp-annotations": {
           "title": "Durables",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -1907,9 +1907,9 @@
         "description": "Returns the monthly unemployment data of the United States. The unemployment rate represents the number of unemployed as a percentage of the labor force. Labor force data are restricted to people 16 years of age and older, who currently reside in 1 of the 50 states or the District of Columbia, who do not reside in institutions (e.g., penal and mental facilities, homes for the aged), and who are not on active duty in the Armed Forces.",
         "x-mcp-annotations": {
           "title": "Unemployment",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -1943,9 +1943,9 @@
         "description": "Returns the monthly US All Employees: Total Nonfarm (commonly known as Total Nonfarm Payroll), a measure of the number of U.S. workers in the economy that excludes proprietors, private household employees, unpaid volunteers, farm employees, and the unincorporated self-employed.",
         "x-mcp-annotations": {
           "title": "Nonfarm Payroll",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -1979,9 +1979,9 @@
         "description": "Returns intraday time series (timestamp, open, high, low, close) of the FX currency pair specified, updated realtime.",
         "x-mcp-annotations": {
           "title": "FX Intraday",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -2015,9 +2015,9 @@
         "description": "Returns the daily time series (timestamp, open, high, low, close) of the FX currency pair specified, updated realtime.",
         "x-mcp-annotations": {
           "title": "FX Daily",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -2051,9 +2051,9 @@
         "description": "Returns the weekly time series (timestamp, open, high, low, close) of the FX currency pair specified, updated realtime. The latest data point is the price information for the week (or partial week) containing the current trading day, updated realtime.",
         "x-mcp-annotations": {
           "title": "FX Weekly",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -2087,9 +2087,9 @@
         "description": "Returns the monthly time series (timestamp, open, high, low, close) of the FX currency pair specified, updated realtime. The latest data point is the prices information for the month (or partial month) containing the current trading day, updated realtime.",
         "x-mcp-annotations": {
           "title": "FX Monthly",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -2123,9 +2123,9 @@
         "description": "Returns company information, financial ratios, and key metrics for the specified equity. Data is generally refreshed on the same day a company reports its latest earnings and financials.",
         "x-mcp-annotations": {
           "title": "Company Overview",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -2159,9 +2159,9 @@
         "description": "Returns a company\u0027s logo URLs in PNG and SVG formats.",
         "x-mcp-annotations": {
           "title": "Company Logo",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -2195,9 +2195,9 @@
         "description": "Returns key ETF metrics and holdings with allocation by asset types and sectors. Includes net assets, expense ratio, turnover, and corresponding ETF holdings/constituents.",
         "x-mcp-annotations": {
           "title": "ETF Profile",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -2231,9 +2231,9 @@
         "description": "Returns historical and future (declared) dividend distributions.",
         "x-mcp-annotations": {
           "title": "Dividends",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -2267,9 +2267,9 @@
         "description": "Returns historical split events.",
         "x-mcp-annotations": {
           "title": "Splits",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -2303,9 +2303,9 @@
         "description": "Returns annual and quarterly income statements with normalized fields. Fields are mapped to GAAP and IFRS taxonomies of the SEC. Data is generally refreshed on the same day a company reports its latest earnings and financials.",
         "x-mcp-annotations": {
           "title": "Income Statement",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -2339,9 +2339,9 @@
         "description": "Returns annual and quarterly balance sheets with normalized fields. Fields are mapped to GAAP and IFRS taxonomies of the SEC. Data is generally refreshed on the same day a company reports its latest earnings and financials.",
         "x-mcp-annotations": {
           "title": "Balance Sheet",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -2375,9 +2375,9 @@
         "description": "Returns annual and quarterly cash flow with normalized fields. Fields are mapped to GAAP and IFRS taxonomies of the SEC. Data is generally refreshed on the same day a company reports its latest earnings and financials.",
         "x-mcp-annotations": {
           "title": "Cash Flow",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -2411,9 +2411,9 @@
         "description": "Returns annual and quarterly earnings (EPS) for the company. Quarterly data also includes analyst estimates and surprise metrics.",
         "x-mcp-annotations": {
           "title": "Earnings",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -2447,9 +2447,9 @@
         "description": "Returns annual and quarterly EPS and revenue estimates with analyst data. Includes analyst count and revision history.",
         "x-mcp-annotations": {
           "title": "Earnings Estimates",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -2483,9 +2483,9 @@
         "description": "Returns a list of active or delisted US stocks and ETFs. Can return data as of the latest trading day or at a specific time in history. Facilitates equity research on asset lifecycle and survivorship.",
         "x-mcp-annotations": {
           "title": "Listing Status",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -2519,9 +2519,9 @@
         "description": "Returns a list of company earnings expected in the next 3, 6, or 12 months.",
         "x-mcp-annotations": {
           "title": "Earnings Calendar",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -2555,9 +2555,9 @@
         "description": "Returns a list of IPOs expected in the next 3 months.",
         "x-mcp-annotations": {
           "title": "IPO Calendar",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -2591,9 +2591,9 @@
         "description": "Returns the simple moving average (SMA) values.",
         "x-mcp-annotations": {
           "title": "SMA",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -2627,9 +2627,9 @@
         "description": "Returns the exponential moving average (EMA) values.",
         "x-mcp-annotations": {
           "title": "EMA",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -2663,9 +2663,9 @@
         "description": "Returns the weighted moving average (WMA) values.",
         "x-mcp-annotations": {
           "title": "WMA",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -2699,9 +2699,9 @@
         "description": "Returns the double exponential moving average (DEMA) values.",
         "x-mcp-annotations": {
           "title": "DEMA",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -2735,9 +2735,9 @@
         "description": "Returns the triple exponential moving average (TEMA) values.",
         "x-mcp-annotations": {
           "title": "TEMA",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -2771,9 +2771,9 @@
         "description": "Returns the triangular moving average (TRIMA) values.",
         "x-mcp-annotations": {
           "title": "TRIMA",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -2807,9 +2807,9 @@
         "description": "Returns the Kaufman adaptive moving average (KAMA) values.",
         "x-mcp-annotations": {
           "title": "KAMA",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -2843,9 +2843,9 @@
         "description": "Returns the MESA adaptive moving average (MAMA) values.",
         "x-mcp-annotations": {
           "title": "MAMA",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -2879,9 +2879,9 @@
         "description": "Returns the volume weighted average price (VWAP) for intraday time series.",
         "x-mcp-annotations": {
           "title": "VWAP",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -2915,9 +2915,9 @@
         "description": "Returns the triple exponential moving average (T3) values.",
         "x-mcp-annotations": {
           "title": "T3",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -2951,9 +2951,9 @@
         "description": "Returns the moving average convergence / divergence (MACD) values.",
         "x-mcp-annotations": {
           "title": "MACD",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -2987,9 +2987,9 @@
         "description": "Returns the moving average convergence / divergence values with controllable moving average type.",
         "x-mcp-annotations": {
           "title": "MACDEXT",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -3023,9 +3023,9 @@
         "description": "Returns the stochastic oscillator (STOCH) values.",
         "x-mcp-annotations": {
           "title": "STOCH",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -3059,9 +3059,9 @@
         "description": "Returns the stochastic fast (STOCHF) values.",
         "x-mcp-annotations": {
           "title": "STOCHF",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -3095,9 +3095,9 @@
         "description": "Returns the relative strength index (RSI) values.",
         "x-mcp-annotations": {
           "title": "RSI",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -3131,9 +3131,9 @@
         "description": "Returns the stochastic relative strength index (STOCHRSI) values.",
         "x-mcp-annotations": {
           "title": "STOCHRSI",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -3167,9 +3167,9 @@
         "description": "Returns the Williams\u0027 %R (WILLR) values.",
         "x-mcp-annotations": {
           "title": "WILLR",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -3203,9 +3203,9 @@
         "description": "Returns the average directional movement index (ADX) values.",
         "x-mcp-annotations": {
           "title": "ADX",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -3239,9 +3239,9 @@
         "description": "Returns the average directional movement index rating (ADXR) values.",
         "x-mcp-annotations": {
           "title": "ADXR",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -3275,9 +3275,9 @@
         "description": "Returns the absolute price oscillator (APO) values.",
         "x-mcp-annotations": {
           "title": "APO",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -3311,9 +3311,9 @@
         "description": "Returns the percentage price oscillator (PPO) values.",
         "x-mcp-annotations": {
           "title": "PPO",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -3347,9 +3347,9 @@
         "description": "Returns the momentum (MOM) values.",
         "x-mcp-annotations": {
           "title": "MOM",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -3383,9 +3383,9 @@
         "description": "Returns the balance of power (BOP) values.",
         "x-mcp-annotations": {
           "title": "BOP",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -3419,9 +3419,9 @@
         "description": "Returns the commodity channel index (CCI) values.",
         "x-mcp-annotations": {
           "title": "CCI",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -3455,9 +3455,9 @@
         "description": "Returns the Chande momentum oscillator (CMO) values.",
         "x-mcp-annotations": {
           "title": "CMO",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -3491,9 +3491,9 @@
         "description": "Returns the rate of change (ROC) values.",
         "x-mcp-annotations": {
           "title": "ROC",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -3527,9 +3527,9 @@
         "description": "Returns the rate of change ratio (ROCR) values.",
         "x-mcp-annotations": {
           "title": "ROCR",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -3563,9 +3563,9 @@
         "description": "Returns the Aroon (AROON) values.",
         "x-mcp-annotations": {
           "title": "AROON",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -3599,9 +3599,9 @@
         "description": "Returns the Aroon oscillator (AROONOSC) values.",
         "x-mcp-annotations": {
           "title": "AROONOSC",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -3635,9 +3635,9 @@
         "description": "Returns the money flow index (MFI) values.",
         "x-mcp-annotations": {
           "title": "MFI",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -3671,9 +3671,9 @@
         "description": "Returns the 1-day rate of change of a triple smooth exponential moving average (TRIX) values.",
         "x-mcp-annotations": {
           "title": "TRIX",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -3707,9 +3707,9 @@
         "description": "Returns the ultimate oscillator (ULTOSC) values.",
         "x-mcp-annotations": {
           "title": "ULTOSC",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -3743,9 +3743,9 @@
         "description": "Returns the directional movement index (DX) values.",
         "x-mcp-annotations": {
           "title": "DX",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -3779,9 +3779,9 @@
         "description": "Returns the minus directional indicator (MINUS_DI) values.",
         "x-mcp-annotations": {
           "title": "Minus DI",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -3815,9 +3815,9 @@
         "description": "Returns the plus directional indicator (PLUS_DI) values.",
         "x-mcp-annotations": {
           "title": "Plus DI",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -3851,9 +3851,9 @@
         "description": "Returns the minus directional movement (MINUS_DM) values.",
         "x-mcp-annotations": {
           "title": "Minus DM",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -3887,9 +3887,9 @@
         "description": "Returns the plus directional movement (PLUS_DM) values.",
         "x-mcp-annotations": {
           "title": "Plus DM",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -3923,9 +3923,9 @@
         "description": "Returns the Bollinger bands (BBANDS) values.",
         "x-mcp-annotations": {
           "title": "BBANDS",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -3959,9 +3959,9 @@
         "description": "Returns the midpoint (MIDPOINT) values. MIDPOINT = (highest value \u002B lowest value)/2.",
         "x-mcp-annotations": {
           "title": "Midpoint",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -3995,9 +3995,9 @@
         "description": "Returns the midpoint price (MIDPRICE) values. MIDPRICE = (highest high \u002B lowest low)/2.",
         "x-mcp-annotations": {
           "title": "Midprice",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -4031,9 +4031,9 @@
         "description": "Returns the parabolic SAR (SAR) values.",
         "x-mcp-annotations": {
           "title": "SAR",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -4067,9 +4067,9 @@
         "description": "Returns the true range (TRANGE) values.",
         "x-mcp-annotations": {
           "title": "TRANGE",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -4103,9 +4103,9 @@
         "description": "Returns the average true range (ATR) values.",
         "x-mcp-annotations": {
           "title": "ATR",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -4139,9 +4139,9 @@
         "description": "Returns the normalized average true range (NATR) values.",
         "x-mcp-annotations": {
           "title": "NATR",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -4175,9 +4175,9 @@
         "description": "Returns the Chaikin A/D line (AD) values.",
         "x-mcp-annotations": {
           "title": "AD",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -4211,9 +4211,9 @@
         "description": "Returns the Chaikin A/D oscillator (ADOSC) values.",
         "x-mcp-annotations": {
           "title": "ADOSC",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -4247,9 +4247,9 @@
         "description": "Returns the on balance volume (OBV) values.",
         "x-mcp-annotations": {
           "title": "OBV",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -4283,9 +4283,9 @@
         "description": "Returns the Hilbert transform, instantaneous trendline (HT_TRENDLINE) values.",
         "x-mcp-annotations": {
           "title": "HT Trendline",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -4319,9 +4319,9 @@
         "description": "Returns the Hilbert transform, sine wave (HT_SINE) values.",
         "x-mcp-annotations": {
           "title": "HT Sine",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -4355,9 +4355,9 @@
         "description": "Returns the Hilbert transform, trend vs cycle mode (HT_TRENDMODE) values.",
         "x-mcp-annotations": {
           "title": "HT Trendmode",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -4391,9 +4391,9 @@
         "description": "Returns the Hilbert transform, dominant cycle period (HT_DCPERIOD) values.",
         "x-mcp-annotations": {
           "title": "HT DCPERIOD",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -4427,9 +4427,9 @@
         "description": "Returns the Hilbert transform, dominant cycle phase (HT_DCPHASE) values.",
         "x-mcp-annotations": {
           "title": "HT DCPHASE",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -4463,9 +4463,9 @@
         "description": "Returns the Hilbert transform, phasor components (HT_PHASOR) values.",
         "x-mcp-annotations": {
           "title": "HT Phasor",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -4499,9 +4499,9 @@
         "description": "Check if the service is healthy.",
         "x-mcp-annotations": {
           "title": "Ping",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -4535,9 +4535,9 @@
         "description": "Add two numbers together.",
         "x-mcp-annotations": {
           "title": "Add Two Numbers",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -4571,9 +4571,9 @@
         "description": "Returns daily, weekly, or monthly OHLC time series data for 200\u002B major market indices (e.g., DJI, SPX, COMP, NDX, VIX, RUT). For the full list of supported indices, use INDEX_CATALOG.",
         "x-mcp-annotations": {
           "title": "Index Data",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -4607,9 +4607,9 @@
         "description": "Returns the full list of supported index symbols with their long-form names.",
         "x-mcp-annotations": {
           "title": "Index Catalog",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -4643,9 +4643,9 @@
         "description": "Returns the latest and historical stock trades disclosed by US congressional representatives.",
         "x-mcp-annotations": {
           "title": "Congress Trades",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -4679,9 +4679,9 @@
         "description": "Returns key metadata for US congressional representatives, such as bioguide_id, district, and time in service.",
         "x-mcp-annotations": {
           "title": "Politician Metadata",
-          "readOnlyHint": true,
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -4714,9 +4714,10 @@
         },
         "description": "Lists the available Alpha Vantage API tools, returning each tool\u0027s name and short description without parameter schemas.",
         "x-mcp-annotations": {
-          "readOnlyHint": true,
+          "title": "List Alpha Vantage Tools",
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -4749,9 +4750,10 @@
         },
         "description": "Returns the full schema for one or more named tools, including each tool\u0027s name, description, and parameter definitions (JSON schema). Accepts a single tool name or a list of tool names.",
         "x-mcp-annotations": {
-          "readOnlyHint": true,
+          "title": "Get Alpha Vantage Tool Schema",
           "destructiveHint": false,
-          "openWorldHint": false
+          "openWorldHint": false,
+          "readOnlyHint": true
         }
       }
     },
@@ -4784,9 +4786,10 @@
         },
         "description": "Executes a named Alpha Vantage API tool with the provided arguments and returns its result.",
         "x-mcp-annotations": {
-          "readOnlyHint": true,
+          "title": "Call Alpha Vantage Tool",
           "destructiveHint": false,
-          "openWorldHint": true
+          "openWorldHint": true,
+          "readOnlyHint": true
         }
       }
     }
@@ -4830,7 +4833,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -4864,7 +4867,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -4897,7 +4900,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -4926,7 +4929,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -4955,7 +4958,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -4984,7 +4987,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -5013,7 +5016,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -5042,7 +5045,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -5071,7 +5074,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -5100,7 +5103,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -5129,7 +5132,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -5145,10 +5148,12 @@
         "type": "object",
         "properties": {
           "entitlement": {
-            "type": "string"
+            "type": "string",
+            "description": "\u0022delayed\u0022 for 15-minute delayed data, \u0022realtime\u0022 for realtime data"
           },
           "return_full_data": {
-            "type": "boolean"
+            "type": "boolean",
+            "description": "Parameter return_full_data"
           }
         },
         "required": [],
@@ -5183,7 +5188,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -5220,7 +5225,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -5241,7 +5246,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -5262,7 +5267,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -5299,7 +5304,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -5324,7 +5329,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -5349,7 +5354,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -5390,7 +5395,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [],
@@ -5413,7 +5418,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -5435,7 +5440,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [],
@@ -5458,7 +5463,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -5479,7 +5484,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -5516,7 +5521,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -5560,7 +5565,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -5589,7 +5594,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [],
@@ -5612,7 +5617,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [],
@@ -5635,7 +5640,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [],
@@ -5658,7 +5663,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [],
@@ -5681,7 +5686,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [],
@@ -5704,7 +5709,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [],
@@ -5727,7 +5732,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [],
@@ -5750,7 +5755,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [],
@@ -5773,7 +5778,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [],
@@ -5796,7 +5801,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [],
@@ -5819,7 +5824,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [],
@@ -5838,7 +5843,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -5867,7 +5872,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -5896,7 +5901,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -5934,7 +5939,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -5965,7 +5970,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -5995,7 +6000,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -6025,7 +6030,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -6051,7 +6056,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [],
@@ -6070,7 +6075,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [],
@@ -6097,7 +6102,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [],
@@ -6120,7 +6125,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [],
@@ -6143,7 +6148,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [],
@@ -6162,7 +6167,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [],
@@ -6181,7 +6186,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [],
@@ -6200,7 +6205,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [],
@@ -6219,7 +6224,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [],
@@ -6238,7 +6243,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [],
@@ -6273,7 +6278,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -6308,7 +6313,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -6338,7 +6343,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -6368,7 +6373,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -6390,7 +6395,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -6411,7 +6416,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -6432,7 +6437,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -6457,7 +6462,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -6482,7 +6487,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -6503,7 +6508,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -6524,7 +6529,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -6545,7 +6550,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -6566,7 +6571,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -6587,7 +6592,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -6612,7 +6617,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [],
@@ -6635,7 +6640,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [],
@@ -6649,7 +6654,8 @@
         "type": "object",
         "properties": {
           "return_full_data": {
-            "type": "boolean"
+            "type": "boolean",
+            "description": "Parameter return_full_data"
           }
         },
         "required": [],
@@ -6680,7 +6686,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min)"
           },
           "datatype": {
             "type": "string",
@@ -6692,7 +6698,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -6728,7 +6734,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min)"
           },
           "datatype": {
             "type": "string",
@@ -6740,7 +6746,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -6776,7 +6782,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min)"
           },
           "datatype": {
             "type": "string",
@@ -6788,7 +6794,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -6824,7 +6830,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min)"
           },
           "datatype": {
             "type": "string",
@@ -6836,7 +6842,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -6872,7 +6878,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min)"
           },
           "datatype": {
             "type": "string",
@@ -6884,7 +6890,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -6920,7 +6926,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min)"
           },
           "datatype": {
             "type": "string",
@@ -6932,7 +6938,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -6968,7 +6974,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min)"
           },
           "datatype": {
             "type": "string",
@@ -6980,7 +6986,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -7012,7 +7018,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min)"
           },
           "fastlimit": {
             "type": "number",
@@ -7032,7 +7038,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -7071,7 +7077,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -7105,7 +7111,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min)"
           },
           "datatype": {
             "type": "string",
@@ -7117,7 +7123,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -7149,7 +7155,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min)"
           },
           "fastperiod": {
             "type": "integer",
@@ -7173,7 +7179,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -7204,7 +7210,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min)"
           },
           "fastperiod": {
             "type": "integer",
@@ -7240,7 +7246,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -7267,7 +7273,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min)"
           },
           "fastkperiod": {
             "type": "integer",
@@ -7299,7 +7305,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -7325,7 +7331,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min)"
           },
           "fastkperiod": {
             "type": "integer",
@@ -7349,7 +7355,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -7383,7 +7389,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min) for the equity markets."
           },
           "datatype": {
             "type": "string",
@@ -7395,7 +7401,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -7431,7 +7437,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min) for the equity markets."
           },
           "fastkperiod": {
             "type": "integer",
@@ -7455,7 +7461,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -7487,7 +7493,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min) for the equity markets."
           },
           "datatype": {
             "type": "string",
@@ -7499,7 +7505,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -7530,7 +7536,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min) for the equity markets."
           },
           "datatype": {
             "type": "string",
@@ -7542,7 +7548,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -7573,7 +7579,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min) for the equity markets."
           },
           "datatype": {
             "type": "string",
@@ -7585,7 +7591,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -7616,7 +7622,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min) for the equity markets."
           },
           "fastperiod": {
             "type": "integer",
@@ -7640,7 +7646,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -7671,7 +7677,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min) for the equity markets."
           },
           "fastperiod": {
             "type": "integer",
@@ -7695,7 +7701,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -7730,7 +7736,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min) for the equity markets."
           },
           "datatype": {
             "type": "string",
@@ -7742,7 +7748,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -7770,7 +7776,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min) for the equity markets."
           },
           "datatype": {
             "type": "string",
@@ -7782,7 +7788,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -7812,7 +7818,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min) for the equity markets."
           },
           "datatype": {
             "type": "string",
@@ -7824,7 +7830,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -7859,7 +7865,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min) for the equity markets."
           },
           "datatype": {
             "type": "string",
@@ -7871,7 +7877,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -7907,7 +7913,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min) for the equity markets."
           },
           "datatype": {
             "type": "string",
@@ -7919,7 +7925,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -7955,7 +7961,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min) for the equity markets."
           },
           "datatype": {
             "type": "string",
@@ -7967,7 +7973,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -7999,7 +8005,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min) for the equity markets."
           },
           "datatype": {
             "type": "string",
@@ -8011,7 +8017,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -8042,7 +8048,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min) for the equity markets."
           },
           "datatype": {
             "type": "string",
@@ -8054,7 +8060,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -8085,7 +8091,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min)"
           },
           "datatype": {
             "type": "string",
@@ -8097,7 +8103,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -8132,7 +8138,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min)"
           },
           "datatype": {
             "type": "string",
@@ -8144,7 +8150,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -8184,7 +8190,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min)"
           },
           "datatype": {
             "type": "string",
@@ -8196,7 +8202,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -8226,7 +8232,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min)"
           },
           "datatype": {
             "type": "string",
@@ -8238,7 +8244,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -8269,7 +8275,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min)"
           },
           "datatype": {
             "type": "string",
@@ -8281,7 +8287,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -8312,7 +8318,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min)"
           },
           "datatype": {
             "type": "string",
@@ -8324,7 +8330,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -8355,7 +8361,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min)"
           },
           "datatype": {
             "type": "string",
@@ -8367,7 +8373,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -8398,7 +8404,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min)"
           },
           "datatype": {
             "type": "string",
@@ -8410,7 +8416,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -8457,7 +8463,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min)"
           },
           "datatype": {
             "type": "string",
@@ -8469,7 +8475,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -8505,7 +8511,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min)"
           },
           "datatype": {
             "type": "string",
@@ -8517,7 +8523,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -8549,7 +8555,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min)"
           },
           "datatype": {
             "type": "string",
@@ -8561,7 +8567,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -8596,7 +8602,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min)"
           },
           "datatype": {
             "type": "string",
@@ -8608,7 +8614,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -8634,7 +8640,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min)"
           },
           "datatype": {
             "type": "string",
@@ -8646,7 +8652,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -8676,7 +8682,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min)"
           },
           "datatype": {
             "type": "string",
@@ -8688,7 +8694,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -8719,7 +8725,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min)"
           },
           "datatype": {
             "type": "string",
@@ -8731,7 +8737,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -8758,7 +8764,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min)"
           },
           "datatype": {
             "type": "string",
@@ -8770,7 +8776,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -8796,7 +8802,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min)"
           },
           "fastperiod": {
             "type": "integer",
@@ -8816,7 +8822,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -8842,7 +8848,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min)"
           },
           "datatype": {
             "type": "string",
@@ -8854,7 +8860,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -8884,7 +8890,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min)"
           },
           "datatype": {
             "type": "string",
@@ -8896,7 +8902,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -8927,7 +8933,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min)"
           },
           "datatype": {
             "type": "string",
@@ -8939,7 +8945,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -8970,7 +8976,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min)"
           },
           "datatype": {
             "type": "string",
@@ -8982,7 +8988,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -9013,7 +9019,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min)"
           },
           "datatype": {
             "type": "string",
@@ -9025,7 +9031,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -9056,7 +9062,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min)"
           },
           "datatype": {
             "type": "string",
@@ -9068,7 +9074,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -9099,7 +9105,7 @@
           },
           "month": {
             "type": "string",
-            "description": "1min, 5min, 15min, 30min, 60min, daily, weekly, monthly"
+            "description": "Note: this parameter is ONLY applicable to intraday intervals (1min, 5min, 15min, 30min, and 60min)"
           },
           "datatype": {
             "type": "string",
@@ -9111,7 +9117,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -9129,7 +9135,8 @@
         "type": "object",
         "properties": {
           "return_full_data": {
-            "type": "boolean"
+            "type": "boolean",
+            "description": "Parameter return_full_data"
           }
         },
         "required": [],
@@ -9143,13 +9150,16 @@
         "type": "object",
         "properties": {
           "a": {
-            "type": "integer"
+            "type": "integer",
+            "description": "Parameter a"
           },
           "b": {
-            "type": "integer"
+            "type": "integer",
+            "description": "Parameter b"
           },
           "return_full_data": {
-            "type": "boolean"
+            "type": "boolean",
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -9179,7 +9189,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [
@@ -9201,7 +9211,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [],
@@ -9228,7 +9238,7 @@
           },
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [],
@@ -9243,7 +9253,7 @@
         "properties": {
           "return_full_data": {
             "type": "boolean",
-            "description": "Set to true to return the complete response without preview truncation. Recommended default for clients that offload large tool results to files (e.g. Claude, Claude Code)."
+            "description": "Parameter return_full_data"
           }
         },
         "required": [],
@@ -9281,17 +9291,16 @@
           "tool_name": {
             "oneOf": [
               {
-                "type": "string",
-                "description": "The name of the tool to get schema for (e.g., \u0027TIME_SERIES_DAILY\u0027)"
+                "type": "string"
               },
               {
                 "type": "array",
                 "items": {
                   "type": "string"
-                },
-                "description": "A list of tool names to get schemas for (e.g., [\u0027TIME_SERIES_DAILY\u0027, \u0027TIME_SERIES_INTRADAY\u0027])"
+                }
               }
-            ]
+            ],
+            "description": "The name of the tool to get schema for (e.g., \u0022TIME_SERIES_DAILY\u0022),"
           }
         },
         "required": [
@@ -9320,10 +9329,18 @@
         "properties": {
           "tool_name": {
             "type": "string",
-            "description": "The name of the tool to call (e.g., \u0027TIME_SERIES_DAILY\u0027)"
+            "description": "The name of the tool to call (e.g., \u0022TIME_SERIES_DAILY\u0022)"
           },
           "arguments": {
-            "type": "object",
+            "oneOf": [
+              {
+                "type": "object",
+                "additionalProperties": true
+              },
+              {
+                "type": "string"
+              }
+            ],
             "description": "Dictionary of arguments matching the tool\u0027s parameter schema"
           }
         },
